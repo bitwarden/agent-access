@@ -10,10 +10,10 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^6",
-    "vite-plugin-wasm": "^3"
+    "vite": "^6.4.6",
+    "vite-plugin-wasm": "^3.6.0"
   },
   "dependencies": {
-    "alpinejs": "^3.15.8"
+    "alpinejs": "^3.17.6"
   }
 }
