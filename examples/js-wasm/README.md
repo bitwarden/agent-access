@@ -16,7 +16,7 @@ Browser-based Agent Access Remote Client using WebAssembly. Wraps the Rust `Remo
 ./build.sh
 
 # 2. Install JS dependencies and start dev server
-pnpm install
+pnpm install --frozen-lockfile
 pnpm dev
 ```
 
