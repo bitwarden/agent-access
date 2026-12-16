@@ -26,6 +26,17 @@ It contains:
 
 Run `cargo build` in this directory. This is a standalone workspace and has no dependencies on any other Bitwarden components. Requires Rust 1.85+.
 
+### Git Hooks
+
+A [husky](https://typicode.github.io/husky/) pre-commit hook runs `cargo fmt` and `cargo clippy` through [lint-staged](https://github.com/lint-staged/lint-staged). The hook uses [pnpm](https://pnpm.io/), whose version is pinned in `package.json` and provided by [Corepack](https://github.com/nodejs/corepack). To install it, you need Node.js 18+:
+
+```shell
+corepack enable
+pnpm install --frozen-lockfile
+```
+
+If you installed the hooks earlier with npm, run `corepack enable` once. Otherwise commits fail with `pnpm: command not found`.
+
 ## Running
 
 ### Relay Server

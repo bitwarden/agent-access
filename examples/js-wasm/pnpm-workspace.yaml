@@ -1,0 +1,6 @@
+# esbuild's postinstall only validates the platform binary, which pnpm already
+# installs via @esbuild/<platform>. Deny it explicitly so pnpm doesn't fail
+# with ERR_PNPM_IGNORED_BUILDS.
+allowBuilds:
+  esbuild: false
+minimumReleaseAge: 10080

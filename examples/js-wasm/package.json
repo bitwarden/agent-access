@@ -2,6 +2,7 @@
   "name": "bw-remote-wasm-demo",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0",
   "scripts": {
     "build:wasm": "wasm-pack build --target web --out-dir pkg",
     "dev": "vite",
@@ -9,10 +10,10 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^6",
-    "vite-plugin-wasm": "^3"
+    "vite": "^6.4.6",
+    "vite-plugin-wasm": "^3.6.0"
   },
   "dependencies": {
-    "alpinejs": "^3.15.8"
+    "alpinejs": "^3.17.6"
   }
 }

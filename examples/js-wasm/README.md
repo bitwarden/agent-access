@@ -6,7 +6,7 @@ Browser-based Agent Access Remote Client using WebAssembly. Wraps the Rust `Remo
 
 - [Rust](https://rustup.rs/) (1.85+)
 - [wasm-pack](https://rustwasm.github.io/wasm-pack/installer/)
-- [Node.js](https://nodejs.org/) (18+)
+- [Node.js](https://nodejs.org/) (18+) with [Corepack](https://github.com/nodejs/corepack) enabled (`corepack enable`) to provide [pnpm](https://pnpm.io/)
 - A listener running on a trusted device (`cargo run --bin aac -- listen`)
 
 ## Build & Run
@@ -16,8 +16,8 @@ Browser-based Agent Access Remote Client using WebAssembly. Wraps the Rust `Remo
 ./build.sh
 
 # 2. Install JS dependencies and start dev server
-npm install
-npm run dev
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 Then in a separate terminal, start a listener:
